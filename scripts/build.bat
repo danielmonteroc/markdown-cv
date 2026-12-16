@@ -30,9 +30,12 @@ if not defined SOURCE_DATE_EPOCH set "SOURCE_DATE_EPOCH=0"
 if not defined FORCE_SOURCE_DATE set "FORCE_SOURCE_DATE=1"
 
 echo Building resume.pdf from resume.md...
-pandoc --defaults pandoc.yaml
-if errorlevel 1 (
-    set "BUILD_EXIT_CODE=%ERRORLEVEL%"
+set "BUILD_LOG=%TEMP%\resume-build-%RANDOM%-%RANDOM%.log"
+pandoc --defaults pandoc.yaml >"%BUILD_LOG%" 2>&1
+set "BUILD_EXIT_CODE=%ERRORLEVEL%"
+findstr /v /c:"Fontconfig error: Cannot load default config file" "%BUILD_LOG%"
+del "%BUILD_LOG%" >nul 2>&1
+if not "%BUILD_EXIT_CODE%"=="0" (
     >&2 echo ERROR: PDF build failed with exit code %BUILD_EXIT_CODE%.
     pause
     exit /b %BUILD_EXIT_CODE%

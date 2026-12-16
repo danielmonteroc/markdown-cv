@@ -7,7 +7,7 @@ phone: 3314-481940
 
 # About Me
 
-Principal Application Software Engineer with 14+ years of experience building software, with a focus on backend and cloud-native services. Experienced in Java, microservices, and Kubernetes, with a track record of technical leadership across the design, development, testing, and delivery of software for enterprise applications and 5G networks.
+Principal Application Software Engineer with 14+ years of experience building software, with a focus on backend and cloud-native services. Experienced in Java, microservices, and Kubernetes, with a track record of technical leadership across the design, development, testing, and delivery of software for enterprise applications.
 
 # Work Experience
 
