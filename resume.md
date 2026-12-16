@@ -34,7 +34,7 @@ Working on Oracle Communications Cloud Native Core as part of the Service Commun
 Contributed to the design and development of several services using agile methodologies and test-driven development practices, with a stronger focus on backend development.
 
 - Designed and developed backend services using Java and Spring technologies, contributing across the software development lifecycle.
-- Applied test-driven development practices to service development and maintenance; add a verified quality or delivery outcome if available.
+- Applied test-driven development practices to service development and maintenance.
 
 **Technologies:** Java, Spring Boot, Spring Core, Spring MVC, Spring Data, Spring WebFlux, Cassandra, MongoDB, Docker, and React.
 
@@ -48,7 +48,7 @@ Contributed to the design and development of several services using agile method
 Worked on an internal ERP application within Oracle Applications Labs, contributing to design, development, testing, support, and maintenance.
 
 - Delivered enhancements and fixes for an internal ERP application across development, testing, and production support.
-- Maintained and supported application functionality using Java, Spring Boot, Hibernate, and Oracle PL/SQL; add a verified user, reliability, or efficiency impact if available.
+- Maintained and supported application functionality using Java, Spring Boot, Hibernate, and Oracle PL/SQL.
 
 **Technologies:** Java, Spring Boot, Hibernate, JUnit, and Oracle PL/SQL.
 
@@ -62,7 +62,7 @@ Worked on an internal ERP application within Oracle Applications Labs, contribut
 Worked with C++, Java, WebSphere, and MQ, primarily on a project to migrate C++ components to J2EE web services.
 
 - Contributed to migrating C++ components to J2EE web services using Java, WebSphere, and MQ.
-- Helped modernize application components by moving functionality into web services; add scope or delivery results if available.
+- Helped modernize application components by moving functionality into web services.
 
 :::
 
@@ -74,7 +74,7 @@ Worked with C++, Java, WebSphere, and MQ, primarily on a project to migrate C++ 
 Developed Android games using the NDK, mainly in C++, along with Java, Python, and ActionScript 3. Focused on resolving performance issues affecting specific devices and graphics processors. Worked with libraries and tools including Irrlicht, Box2D, GameSWF, and the Android SDK.
 
 - Diagnosed and resolved performance issues affecting selected Android devices and graphics processors.
-- Developed Android game features using C++ and the NDK, with Java, Python, and ActionScript 3; add verified performance or release outcomes if available.
+- Developed Android game features using C++ and the NDK, with Java, Python, and ActionScript 3.
 
 :::
 
