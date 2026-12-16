@@ -1,7 +1,9 @@
-from: markdown+raw_tex
+from: markdown+raw_tex+fenced_divs
 standalone: true
 pdf-engine: tectonic
 template: template.tex
 input-files:
   - resume.md
 output-file: resume.pdf
+filters:
+  - workentry.lua

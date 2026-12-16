@@ -18,7 +18,15 @@ Arch Linux with pacman:
 ./scripts/install-linux-dependencies.sh
 ```
 
-Windows with Chocolatey, from PowerShell:
+Windows with winget, from Command Prompt:
+
+```bat
+scripts\install-windows-dependencies.bat
+```
+
+If winget cannot install Tectonic, the PowerShell installer falls back to Tectonic's official Windows installer and adds it to the current user's `PATH`.
+
+Or run the PowerShell installer directly:
 
 ```powershell
 .\scripts\install-windows-dependencies.ps1
@@ -33,6 +41,12 @@ The build is the same on every platform. From a POSIX shell, including Git Bash 
 ```
 
 The script converts the repository's `resume.md` to `resume.pdf` and sets reproducible-build timestamps, so rebuilding unchanged content produces the same PDF.
+
+On Windows, run:
+
+```bat
+scripts\build.bat
+```
 
 ## Build directly
 

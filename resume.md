@@ -11,6 +11,8 @@ Principal Application Software Engineer with 14+ years of experience building so
 
 # Work Experience
 
+::: {.workentry}
+
 ## Oracle
 
 **Principal Application Software Engineer** \hfill Nov 2021 -- Sep 2026
@@ -22,6 +24,9 @@ Working on Oracle Communications Cloud Native Core as part of the Service Commun
 
 **Technologies:** Java, Micronaut, Spring Boot, Gradle, Kubernetes, Helm, GitLab CI/CD, REST APIs, and HTTP/2.
 
+:::
+
+::: {.workentry}
 ## Digital On Us
 
 **Senior Software Engineer** \hfill May 2019 -- Oct 2021
@@ -33,6 +38,9 @@ Contributed to the design and development of several services using agile method
 
 **Technologies:** Java, Spring Boot, Spring Core, Spring MVC, Spring Data, Spring WebFlux, Cassandra, MongoDB, Docker, and React.
 
+:::
+
+::: {.workentry}
 ## Oracle
 
 **Senior Software Engineer** \hfill Nov 2016 -- Apr 2019
@@ -44,6 +52,9 @@ Worked on an internal ERP application within Oracle Applications Labs, contribut
 
 **Technologies:** Java, Spring Boot, Hibernate, JUnit, and Oracle PL/SQL.
 
+:::
+
+::: {.workentry}
 ## Tata Consultancy Services
 
 **Software Engineer** \hfill Jun 2015 -- Nov 2016
@@ -53,6 +64,9 @@ Worked with C++, Java, WebSphere, and MQ, primarily on a project to migrate C++ 
 - Contributed to migrating C++ components to J2EE web services using Java, WebSphere, and MQ.
 - Helped modernize application components by moving functionality into web services; add scope or delivery results if available.
 
+:::
+
+::: {.workentry}
 ## Gameloft
 
 **Software Engineer** \hfill Apr 2012 -- Jan 2015
@@ -61,6 +75,8 @@ Developed Android games using the NDK, mainly in C++, along with Java, Python, a
 
 - Diagnosed and resolved performance issues affecting selected Android devices and graphics processors.
 - Developed Android game features using C++ and the NDK, with Java, Python, and ActionScript 3; add verified performance or release outcomes if available.
+
+:::
 
 # Skills
 
