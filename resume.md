@@ -5,11 +5,9 @@ email: ing.danielmontero@gmail.com
 phone: 3314-481940
 ---
 
-# Education
+# About Me
 
-## Universidad de Guadalajara
-
-**Bachelor's degree in Computer Engineering** \hfill Sep 2007 -- Jan 2012
+Principal Application Software Engineer with 14+ years of experience building software, with a focus on backend and cloud-native services. Experienced in Java, microservices, and Kubernetes, with a track record of technical leadership across the design, development, testing, and delivery of software for enterprise applications and 5G networks.
 
 # Work Experience
 
@@ -17,7 +15,10 @@ phone: 3314-481940
 
 **Principal Application Software Engineer** \hfill Nov 2021 -- Sep 2026
 
-Working on Oracle Communications Cloud Native Core as part of the Service Communication Proxy (SCP) team. Contributing to the design, development, testing, and maintenance of cloud-native microservices for 5G networks. Serving as a Technical Lead for multiple features, providing technical direction, coordinating development efforts, and driving features from design through implementation and delivery.
+Working on Oracle Communications Cloud Native Core as part of the Service Communication Proxy (SCP) team. Contributing to the design, development, testing, and maintenance of cloud-native microservices for 5G networks.
+
+- Led multiple feature efforts from design through delivery, providing technical direction and coordinating implementation across the team.
+- Contributed to the development and maintenance of 5G Service Communication Proxy microservices using Java and Micronaut in Kubernetes environments.
 
 **Technologies:** Java, Micronaut, Spring Boot, Gradle, Kubernetes, Helm, GitLab CI/CD, REST APIs, and HTTP/2.
 
@@ -25,7 +26,10 @@ Working on Oracle Communications Cloud Native Core as part of the Service Commun
 
 **Senior Software Engineer** \hfill May 2019 -- Oct 2021
 
-Contributed to the design and development of several services using agile methodologies and test-driven development practices. Worked across the full stack, with a stronger focus on backend development.
+Contributed to the design and development of several services using agile methodologies and test-driven development practices, with a stronger focus on backend development.
+
+- Designed and developed backend services using Java and Spring technologies, contributing across the software development lifecycle.
+- Applied test-driven development practices to service development and maintenance; add a verified quality or delivery outcome if available.
 
 **Technologies:** Java, Spring Boot, Spring Core, Spring MVC, Spring Data, Spring WebFlux, Cassandra, MongoDB, Docker, and React.
 
@@ -35,6 +39,9 @@ Contributed to the design and development of several services using agile method
 
 Worked on an internal ERP application within Oracle Applications Labs, contributing to design, development, testing, support, and maintenance.
 
+- Delivered enhancements and fixes for an internal ERP application across development, testing, and production support.
+- Maintained and supported application functionality using Java, Spring Boot, Hibernate, and Oracle PL/SQL; add a verified user, reliability, or efficiency impact if available.
+
 **Technologies:** Java, Spring Boot, Hibernate, JUnit, and Oracle PL/SQL.
 
 ## Tata Consultancy Services
@@ -43,11 +50,17 @@ Worked on an internal ERP application within Oracle Applications Labs, contribut
 
 Worked with C++, Java, WebSphere, and MQ, primarily on a project to migrate C++ components to J2EE web services.
 
+- Contributed to migrating C++ components to J2EE web services using Java, WebSphere, and MQ.
+- Helped modernize application components by moving functionality into web services; add scope or delivery results if available.
+
 ## Gameloft
 
 **Software Engineer** \hfill Apr 2012 -- Jan 2015
 
 Developed Android games using the NDK, mainly in C++, along with Java, Python, and ActionScript 3. Focused on resolving performance issues affecting specific devices and graphics processors. Worked with libraries and tools including Irrlicht, Box2D, GameSWF, and the Android SDK.
+
+- Diagnosed and resolved performance issues affecting selected Android devices and graphics processors.
+- Developed Android game features using C++ and the NDK, with Java, Python, and ActionScript 3; add verified performance or release outcomes if available.
 
 # Skills
 
@@ -62,4 +75,10 @@ Developed Android games using the NDK, mainly in C++, along with Java, Python, a
 **Databases:** Oracle, PostgreSQL, MySQL, Cassandra, and MongoDB.
 
 **Cloud and containers:** Kubernetes, Helm, Docker, and Azure.
+
+# Education
+
+## Universidad de Guadalajara
+
+**Bachelor's degree in Computer Engineering** \hfill Sep 2007 -- Jan 2012
 
