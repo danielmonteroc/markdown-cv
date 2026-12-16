@@ -7,7 +7,7 @@ phone: 3314-481940
 
 # About Me
 
-Principal Application Software Engineer with 14+ years of experience building software, with a focus on backend and cloud-native services. Experienced in Java, microservices, and Kubernetes, with a track record of technical leadership across the design, development, testing, and delivery of software for enterprise applications.
+Principal Software Engineer with 14+ years of experience designing, developing, and delivering enterprise-grade software solutions, specializing in backend engineering and cloud-native architectures. Strong technical expertise in Java, microservices, and Kubernetes, with a proven track record of driving architectural decisions, leading complex engineering initiatives, and delivering scalable, reliable, and high-performance applications. Experienced in providing technical direction across the software development lifecycle, collaborating with cross-functional teams, and establishing engineering standards and best practices to support business-critical systems.
 
 # Work Experience
 
@@ -91,6 +91,28 @@ Developed Android games using the NDK, mainly in C++, along with Java, Python, a
 **Databases:** Oracle, PostgreSQL, MySQL, Cassandra, and MongoDB.
 
 **Cloud and containers:** Kubernetes, Helm, Docker, and Azure.
+
+# Palabras Clave 
+
+**Architectural Decision-Making 
+
+**Engineering Leadership
+
+**Technical Strategy
+
+**Scalability Engineering
+
+**Domain-Driven Design (DDD)
+
+**Event-Driven Architecture
+
+**Microservices Architecture
+
+**Distributed Systems
+
+**System Design
+
+**Software Architecture
 
 # Education
 
